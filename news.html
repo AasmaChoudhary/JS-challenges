@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Event Driven JS</title>
+    <style>
+        #news-container {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .news-card {
+            width: 33.33%;              
+            border: 1px solid #000;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+        .search-box{
+            display: flex;
+            justify-content: center; 
+            margin:20px;
+        }
+        .news-card img {
+            width: 100%;
+            height: 400px;        
+            display: block;
+        }
+
+    </style>
+  </head>
+  <body>
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Enter search keyword">
+        <button id="searchBtn">Search</button>
+    </div>
+    <div id="news-container">
+        <div class="news-card"></div>
+        <div class="news-card"></div>
+        <div class="news-card"></div>
+        <div class="news-card"></div>
+        <div class="news-card"></div>
+        <div class="news-card"></div>
+        <div class="news-card"></div>
+        <div class="news-card"></div>
+        <div class="news-card"></div>
+    </div>
+    <div id="error"></div>
+    <script src="news.js"></script>
+  </body>
+</html>
